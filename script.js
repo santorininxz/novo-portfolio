@@ -1,8 +1,8 @@
 // 01. Personalize seus dados de contato. Deixe vazio para ocultar o link.
 const contato = {
-  email: '', // Exemplo: 'nome@provedor.com'
-  github: '', // Exemplo: 'https://github.com/seuusuario'
-  linkedin: '' // Exemplo: 'https://www.linkedin.com/in/seuusuario/'
+  email: 'andressampjf@gmail.com', 
+  github: 'https://github.com/santorininxz', 
+  linkedin: 'https://www.linkedin.com/in/andressampjf/' 
 };
 
 // 02. Tema claro/escuro, com preferência salva localmente.
